@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/front.svg" width="300" alt="ASCII Converter logo" />
+  <img width="1013" height="616" alt="Skærmbillede 2026-11-16 185554" src="https://github.com/user-attachments/assets/39dee4a0-8ad1-45c8-bff9-93e5f3825417" />
 </p>
 
 # ASCII Converter
